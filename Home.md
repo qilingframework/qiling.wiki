@@ -10,6 +10,7 @@ Qiling is an advanced binary emulation framework, with the following features:
 * Fine-grain instrumentation: allows hooks at various levels (instruction/basic-block/memory-access/exception/syscall/IO/etc)
 * Allows dynamic hotpatch on-the-fly running code, including the loaded library
 * True framework in Python, making it easy to build customized security analysis tools on top
-* Qiling is backed by [Unicorn engine](https://www.unicorn-engine.org/).
+
+Qiling is backed by [Unicorn engine](https://www.unicorn-engine.org/).
 
 Visit our website https://www.qiling.io/ for more information.
