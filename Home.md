@@ -133,6 +133,19 @@ In the rapidly evolving landscape of cybersecurity, traditional static analysis 
 - Improved stability for multithreaded emulation scenarios
 - Enhanced compatibility with newer Python versions
 
+## 🚀 Getting Started
+
+### Choose Your Path
+
+#### 🏃‍♂️ **Quick Start** (5 minutes)
+Ready to jump right in? Follow our [Quick Start Guide](Quick-Start-Guide) to run your first emulation in minutes.
+
+#### 🎓 **Structured Learning** (Recommended)
+New to Qiling? Follow our comprehensive [Learning Path](Learning-Path) designed to take you from beginner to expert systematically.
+
+#### 📚 **Reference Documentation**
+Need specific API information? Jump to our [Complete API Reference](API-Reference) for detailed documentation.
+
 ## Quick Start Examples
 
 ### Binary Emulation
@@ -271,18 +284,28 @@ pip install -e .
 docker pull qilingframework/qiling:latest
 ```
 
-### 📚 **Learning Path**
-1. **[Installation Guide](Installation)** - Complete setup instructions
-2. **[Getting Started](Getting-Started)** - Your first Qiling script
-3. **[API Reference](API-Reference)** - Comprehensive API documentation
-4. **[Advanced Usage](Advanced-Usage)** - Professional analysis techniques
-5. **[Platform Guides](Platform-Guides)** - Platform-specific documentation
+### 📚 **Systematic Learning Path**
+1. **[Quick Start Guide](Quick-Start-Guide)** - Get running in 5 minutes
+2. **[Learning Path](Learning-Path)** - Structured beginner to expert progression
+3. **[Basic Usage](Basic-Usage)** - Essential patterns and techniques
+4. **[Architecture Overview](Architecture-Overview)** - Understanding Qiling's design
+5. **[Complete API Reference](API-Reference)** - Comprehensive API documentation
+
+### 🖥️ **Platform-Specific Guides**
+- **[Windows Emulation](Windows-Emulation)** - Windows analysis techniques
+- **[Linux Emulation](Linux-Emulation)** - Linux system emulation
+- **[MCU/Firmware Emulation](MCU-Firmware-Emulation)** - Embedded system analysis
 
 ### 🎯 **Use Case Guides**
 - **[Malware Analysis](Malware-Analysis)** - Complete malware analysis workflow
-- **[Firmware Analysis](Firmware-Analysis)** - IoT and firmware security
-- **[Vulnerability Research](Vulnerability-Research)** - Bug hunting and exploitation
 - **[Reverse Engineering](Reverse-Engineering)** - Professional RE techniques
+- **[Fuzzing](Fuzzing)** - Vulnerability discovery and testing
+- **[Step-by-Step Tutorials](Tutorials)** - Hands-on learning examples
+
+### 🛠️ **Tools & Integration**
+- **[QlTool](QlTool)** - Command-line interface and automation
+- **[Debugging](Debugging)** - Interactive debugging techniques
+- **[Performance Tuning](Performance-Tuning)** - Optimization strategies
 
 ## Professional Support
 
