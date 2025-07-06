@@ -4,7 +4,7 @@ This guide will walk you through the essential steps to get up and running with 
 
 ## 1. Installation
 
-First, ensure you have Qiling installed. If not, refer to the [Installation](Installation.md) guide.
+First, ensure you have Qiling installed. If not, refer to the [Installation](Installation) guide.
 
 ## 2. Emulating a simple binary
 
