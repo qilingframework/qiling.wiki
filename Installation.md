@@ -23,6 +23,7 @@ To install Qiling from source, clone the repository from GitHub and install the 
 ```bash
 git clone https://github.com/qilingframework/qiling.git
 cd qiling
+git submodule update --init --recursive
 pip install -r requirements.txt
 python setup.py install
 ```
